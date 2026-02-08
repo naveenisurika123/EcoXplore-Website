@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoXplore Adventures - Our Gallery</title>
+    <meta name="description" content="Discover our eco-friendly adventure tours in Sri Lanka: hiking, cycling, rafting, wildlife safaris and cultural experiences.">
+    
+    <!-- Same CSS/JS as other pages for consistency -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <!-- Skip link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER (Same as other pages) -->
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <a href="index.html" class="brand" aria-label="EcoXplore Adventures home">
+                <span class="logo-icon">🌿</span>
+                <span class="logo-text">EcoXplore <span class="logo-sub">Adventures</span></span>
+            </a>
+            
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+                <span class="menu-icon">☰</span>
+            </button>
+            
+            <nav id="main-nav" class="main-nav" role="navigation" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li class="nav-item"><a href="tours.html" class="nav-link"><i class="fas fa-map-marked-alt"></i> Tours & Packages</a></li>
+                    <li class="nav-item active"><a href="gallery.html" class="nav-link"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li class="nav-item highlight"><a href="booking.html" class="nav-link btn-book"><i class="fas fa-calendar-check"></i> Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+  <main>
+    <section id="gallery-hero">
+        <div class="hero-wrapper">
+        <img src="img/Gallery 1.jpg" alt="Gallery" style="width:100%; height:auto;">
+        <div class="hero-text">
+            <h1>Our Gallery</h1>
+            <h2>Explore the Beauty of Sri Lanka Through Our Lens</h2>
+        </div>
+        </div>
+    </section>
+
+    <section class="text-section">
+        <h2>Authentic Moments & Unforgettable Adventures</h2>
+        <p>Browse through a collection of stunning moments captured across Sri Lanka's diverse landscapes, rich culture, and incredible wildlife. Each image tells a story of authentic experiences and unforgettable adventures with EcoXplore Adventures.</p>
+    </section>
+
+    <section class="gallery-tabs-section">
+      <div class="category-tabs">
+        <button class="tab-btn active" data-category="all">All</button>
+        <button class="tab-btn" data-category="trekking">Trekking</button>
+        <button class="tab-btn" data-category="wildlife">Wildlife</button>
+        <button class="tab-btn" data-category="cycling">Cycling</button>
+        <button class="tab-btn" data-category="adventure">Adventure</button>
+        <button class="tab-btn" data-category="beaches">Beaches</button>
+        <button class="tab-btn" data-category="camping">Camping</button>
+      </div>
+    </section>
+
+    <section class="gallery-large-cards" id="large-cards-section">
+
+<!-- Trekking -->
+     <div class="gallery-group" data-category="trekking">
+     <h3>Trekking</h3>
+       <div class="gallery-row">
+        <img src="img/trekking-1.jpg">
+        <img src="img/trekking-2.jpg">
+        <img src="img/trekking-3.jpg">
+        <img src="img/trekking-4.jpg">
+        <img src="img/trekking-5.jpg">
+        <img src="img/trekking-6.jpg">
+        <img src="img/trekking-7.jpg">
+        <img src="img/trekking-8.jpg">
+      </div>
+    </div>
+
+<!-- Wildlife -->
+    <div class="gallery-group" data-category="wildlife">
+    <h3>Wildlife</h3>
+      <div class="gallery-row">
+       <img src="img/wildlife-1.jpg">
+       <img src="img/wildlife-2.webp">
+       <img src="img/wildlife-3.jpg">
+       <img src="img/wildlife-4.jpg">
+       <img src="img/wildlife-5.jpg">
+       <img src="img/wildlife-6.jpg">
+       <img src="img/wildlife-7.jpg">
+       <img src="img/wildlife-8.jpg">
+      </div>
+    </div>
+
+<!-- Cycling -->
+    <div class="gallery-group" data-category="cycling">
+    <h3>Cycling</h3>
+      <div class="gallery-row">
+       <img src="img/cycling-1.jpg">
+       <img src="img/cycling-2.jpg">
+       <img src="img/cycling-3.avif">
+       <img src="img/cycling-4.jpg">
+       <img src="img/cycling-5.jpg">
+       <img src="img/cycling-6.webp">
+       <img src="img/cycling-7.jpg">
+       <img src="img/cycling-8.jpg">
+      </div>
+    </div>
+
+<!-- Adventure -->
+    <div class="gallery-group" data-category="adventure">
+    <h3>Adventure</h3>
+      <div class="gallery-row">
+       <img src="img/adventure-1.jpg">
+       <img src="img/adventure-2.jpg">
+       <img src="img/adventure-3.webp">
+       <img src="img/adventure-4.jpg">
+       <img src="img/adventure-5.jpg">
+       <img src="img/adventure-6.jpg">
+       <img src="img/adventure-7.jpg">
+       <img src="img/adventure-8.jpg">
+      </div>
+    </div>
+
+<!-- Beaches -->
+    <div class="gallery-group" data-category="beaches">
+    <h3>Beaches</h3>
+      <div class="gallery-row">
+       <img src="img/beaches-1.jpg">
+       <img src="img/beaches-2.webp">
+       <img src="img/beaches-3.jpg">
+       <img src="img/beaches-4.jpg">
+       <img src="img/beaches-5.jpg">
+       <img src="img/beaches-6.jpg">
+       <img src="img/beaches-7.jpg">
+       <img src="img/beaches-8.webp">
+      </div>
+    </div>
+
+<!-- Camping -->
+    <div class="gallery-group" data-category="camping">
+    <h3>Camping</h3>
+      <div class="gallery-row">
+       <img src="img/camping-1.jpg">
+       <img src="img/camping-2.jpg">
+       <img src="img/camping-3.jpg">
+       <img src="img/camping-4.jpg">
+       <img src="img/camping-5.jpg">
+       <img src="img/camping-6.jpg">
+       <img src="img/camping-7.jpg">
+       <img src="img/camping-8.jpg">
+      </div>
+    </div>
+
+
+    </section>
+  </main>
+
+    <!-- FOOTER (Same as homepage) -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-heading">EcoXplore Adventures</h3>
+                    <p class="footer-text">Sustainable tourism experiences in Sri Lanka from 2022.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="tours.html">All Tours</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="booking.html">Booking Inquiry</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <address class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 12/1/A, Kandy Road, Nittambuwa, Sri Lanka</p>
+                        <p><i class="fas fa-phone"></i> +94 71 123 4567</p>
+                        <p><i class="fas fa-envelope"></i> info@ad_ecoxplore.com</p>
+                    </address>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 EcoXplore Adventures. All rights reserved. | 
+                   <a href="privacy.html">Privacy Policy</a> | 
+                   <a href="terms.html">Terms of Service</a> | 
+                   <a href="sustainability.html">Sustainability Commitment</a>
+                </p>
+                <p class="footer-note">Designed with <i class="fas fa-heart" style="color:#e74c3c;"></i> for sustainable tourism</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="assets/script.js" defer></script>
+    
+</body>
+</html>
